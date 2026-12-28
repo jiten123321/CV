@@ -9,157 +9,224 @@
 <meta property="og:url" content="https://jitendranaik.me/">
 <meta property="og:title" content="Jitendra Naik | Web3 Community, Event &amp; Growth Manager">
 <meta property="og:description" content="7+ years scaling Web3 ecosystems: 5M+ wallets onboarded, 700K+ followers grown, and 15M+ impressions across BNB Chain, NEAR, Palmswap, and more.">
-<meta property="og:image" content="https://jitendranaik.me/og-image.jpg">
+<meta property="og:image" content="https://jitendranaik.me/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Jitendra Naik speaking on stage at a BNB Hack event">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Jiten_2009">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#090a0c">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="image" href="img/stage.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#fafaf9;--white:#fff;--text:#1a1a1a;--ts:#3d3d3d;--tm:#6b6b6b;--tl:#9a9a9a;--border:#e8e8e5;--soft:#f0f0ed;--serif:'DM Serif Display',serif;--sans:'DM Sans',sans-serif}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.7}
-a{color:var(--text);text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
-section{padding:80px 0}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;min-width:0}
+:root{color-scheme:dark;--bg:#090a0c;--panel:#111317;--line:#262a32;--text:#f5f6f7;--ts:#ccd0d7;--tm:#a2a8b4;--y:#f0b90b;--head:'Sora',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font:16px/1.65 var(--sans);background:var(--bg);color:var(--text);overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.2;text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+section{padding:72px 0}
 
-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,250,249,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+nav{position:fixed;inset:0 0 auto;z-index:100;background:rgba(9,10,12,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.nav-name{font-family:var(--serif);font-size:18px}
-.nav-links{display:flex;gap:28px;list-style:none}
-.nav-links a{font-size:13px;font-weight:500;color:var(--tm);letter-spacing:.3px;transition:color .2s}
-.nav-links a:hover{color:var(--text)}
-.nav-contact{font-size:13px;font-weight:600;padding:8px 20px;border:1.5px solid var(--text);border-radius:6px;transition:all .2s}
-.nav-contact:hover{background:var(--text);color:var(--bg)}
+.nav-name{font:700 17px var(--head)}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{font-size:14px;font-weight:500;color:var(--tm);transition:color .2s}
+.nav-links a:hover{color:var(--y)}
+.nav-contact{font-size:14px;font-weight:600;padding:9px 20px;border-radius:8px;background:var(--y);color:#111;transition:background .2s}
+.nav-contact:hover{background:#ffd34d}
 .nav-contact-m{display:none}
-.hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px}
-.hamburger span{display:block;width:20px;height:1.5px;background:var(--text);margin:4px 0}
+.hamburger{display:none;padding:12px;margin-right:-12px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--text);margin:5px 0}
 
-.hero{min-height:100vh;display:flex;align-items:center;padding-top:64px;border-bottom:1px solid var(--border)}
-.hero-inner{padding:80px 0}
-.hero-label{font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--tl);margin-bottom:24px}
-.hero h1{font-family:var(--serif);font-size:clamp(40px,6vw,68px);font-weight:400;line-height:1.1;margin-bottom:28px;max-width:720px}
-.hero-desc{font-size:17px;color:var(--tm);max-width:520px;line-height:1.75;margin-bottom:48px}
-.hero-row{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 40px;padding-top:48px;border-top:1px solid var(--border)}
-.hero-stat span{display:block;font-family:var(--serif);font-size:32px;line-height:1.1}
-.hero-stat p{font-size:11px;color:var(--tl);text-transform:uppercase;letter-spacing:1.4px;font-weight:500;margin-top:6px}
+.hero{position:relative;min-height:min(100vh,900px);min-height:min(100svh,900px);display:flex;align-items:center;padding:112px 0 72px;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.75}
+.hero-photo{position:absolute;top:0;right:0;bottom:0;width:56%;-webkit-mask:linear-gradient(90deg,transparent,#000 48%),linear-gradient(0deg,transparent,#000 24%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 48%),linear-gradient(0deg,transparent,#000 24%);mask-composite:intersect}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:78% 50%}
+.hero .wrap{position:relative;width:100%}
+.hero-inner{max-width:640px}
+.hero-label{font-size:17px;color:var(--ts);margin-bottom:22px}
+.hero-label strong{color:var(--y);font-weight:600}
+.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:700;line-height:1.06;letter-spacing:-.03em;margin-bottom:26px}
+.hero-desc{font-size:18px;color:var(--ts);max-width:530px;margin-bottom:38px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{font-weight:600;padding:14px 26px;border-radius:10px;border:1px solid #4a505c;background:rgba(9,10,12,.6);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--y)}
+.btn.main{background:var(--y);border-color:var(--y);color:#111}
+.btn.main:hover{background:#ffd34d}
 
-.s-label{font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--tl);margin-bottom:8px}
-.s-title{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-weight:400;line-height:1.15}
-.s-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;gap:24px;flex-wrap:wrap}
+.stats{padding:0 0 24px}
+.big{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}
+.big .hero-stat{padding:44px 32px}
+.big .hero-stat:first-child{padding-left:0}
+.big .hero-stat+.hero-stat{border-left:1px solid var(--line)}
+.hero-stat span{display:block;font-family:var(--head);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.03em;line-height:1.1}
+.big span{font-size:clamp(44px,7vw,88px);color:var(--y)}
+.hero-stat p{font-size:15px;color:var(--tm);margin-top:8px}
+.small{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;padding-top:36px}
+.small span{font-size:28px}
+.small p{font-size:14px;margin-top:4px}
 
-#about{border-bottom:1px solid var(--border)}
-.about-grid{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
-.about-photo{aspect-ratio:3/2;background:var(--soft);border-radius:8px;overflow:hidden;position:relative}
-.about-photo img{width:100%;height:100%;object-fit:cover;display:block}
-.about-text p{font-size:16px;color:var(--ts);margin-bottom:16px}
-.about-meta{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px;padding-top:36px;border-top:1px solid var(--border)}
-.about-meta-item label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--tl);display:block;margin-bottom:4px}
-.about-meta-item span{font-size:15px;font-weight:500}
+.s-label{font-size:15px;font-weight:500;color:var(--y);margin-bottom:10px}
+.s-title{font-size:clamp(30px,4.2vw,48px);font-weight:700;letter-spacing:-.025em;line-height:1.1}
+.s-head{margin-bottom:52px}
 
-#experience{border-bottom:1px solid var(--border)}
-.exp-item{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:40px 0;border-top:1px solid var(--border)}
-.exp-item:first-child{border-top:1px solid var(--border)}
-.exp-date{font-size:13px;color:var(--tl);padding-top:4px;font-weight:500}
-.exp-role{font-size:19px;font-weight:700;margin-bottom:4px;letter-spacing:-.2px}
-.exp-company{font-size:14px;color:var(--tm);margin-bottom:14px;font-weight:500}
-.exp-summary{font-size:14px;color:var(--ts);line-height:1.7;margin-bottom:18px}
-.exp-bullets{list-style:none;margin:0 0 18px;display:flex;flex-direction:column;gap:9px}
-.exp-bullets li{font-size:14px;color:var(--ts);line-height:1.65;padding-left:20px;position:relative}
-.exp-bullets li::before{content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;background:var(--text);border-radius:50%}
-.exp-bullets li strong{font-weight:700;color:var(--text)}
-.exp-tags{display:flex;flex-wrap:wrap;gap:6px}
-.exp-tag{font-size:12px;font-weight:600;color:var(--ts);background:var(--soft);padding:5px 12px;border-radius:4px}
+.about-grid{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.about-text p{font-size:17px;color:var(--ts);margin-bottom:20px}
+.about-meta{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.about-meta-item label{font-size:14px;color:var(--tm);display:block;margin-bottom:2px}
+.about-meta-item span{font-weight:600}
 
-#events{border-bottom:1px solid var(--border)}
-.events-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.event-card{display:block;background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:all .25s;color:inherit;text-decoration:none}
-.event-card:hover{box-shadow:0 8px 30px rgba(0,0,0,.06);transform:translateY(-2px)}
-.event-img{height:180px;background:var(--soft);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.event-img img{width:100%;height:100%;object-fit:cover;display:block}
-.event-badge{position:absolute;top:12px;left:12px;font-size:11px;font-weight:600;color:var(--ts);background:var(--white);padding:3px 10px;border-radius:4px}
-.event-body{padding:20px}
-.event-body h3{font-size:16px;font-weight:700;margin-bottom:6px}
-.event-body p{font-size:13px;color:var(--tm);line-height:1.6;margin-bottom:12px}
-.event-meta{font-size:12px;color:var(--tl);display:flex;gap:16px}
+.timeline{position:relative;padding-left:44px}
+.timeline::before,.t-fill{content:"";position:absolute;left:7px;top:10px;bottom:0;width:2px;background:var(--line)}
+.t-fill{background:linear-gradient(var(--y),#ffdf70);box-shadow:0 0 14px rgba(240,185,11,.55);transform:scaleY(0);transform-origin:top}
+.exp-item{position:relative;display:grid;grid-template-columns:190px 1fr;gap:36px;padding-bottom:72px}
+.exp-item:last-child{padding-bottom:0}
+.exp-item::before{content:"";position:absolute;z-index:1;left:-44px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid #4a505c;transition:.4s}
+.exp-item.on::before{border-color:var(--y);box-shadow:0 0 0 5px rgba(240,185,11,.16),0 0 20px rgba(240,185,11,.6)}
+.exp-date{font-size:15px;color:var(--tm);font-weight:500}
+.exp-role{font:700 23px/1.25 var(--head);letter-spacing:-.015em;margin-bottom:6px}
+.exp-company{font-size:15px;color:var(--y);font-weight:500;margin-bottom:16px}
+.exp-summary{color:var(--ts);margin-bottom:20px;max-width:70ch}
+.exp-bullets{list-style:none;display:grid;gap:12px;max-width:76ch}
+.exp-bullets li{font-size:15px;color:var(--tm);padding-left:22px;position:relative}
+.exp-bullets li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;background:var(--y);transform:rotate(45deg) scale(.85)}
+.exp-bullets li strong{font-weight:600;color:var(--text)}
+.js .exp-bullets:not(.all) li:not(.top){display:none}
+.more{display:none;margin-top:14px;padding:10px 0;font-size:15px;font-weight:600;color:var(--y)}
+.js .more{display:inline-block}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+.exp-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.exp-tag{font-size:13px;font-weight:500;color:var(--ts);background:var(--panel);border:1px solid var(--line);padding:5px 12px;border-radius:6px}
 
-#gallery{border-bottom:1px solid var(--border)}
-.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px}
-.g-item{background:var(--soft);border-radius:8px;position:relative;cursor:zoom-in;transition:opacity .25s;overflow:hidden}
-.g-item:hover{opacity:.85}
+.events-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.event-card{grid-column:span 2}
+.event-card:nth-child(2),.event-card:nth-child(3){grid-column:span 3}
+.event-card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+a.event-card:hover{border-color:var(--y);box-shadow:0 0 36px rgba(240,185,11,.16)}
+.event-img{aspect-ratio:16/9;position:relative;overflow:hidden}
+.event-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.event-card:hover img,.g-item:hover img{transform:scale(1.05)}
+.event-badge{position:absolute;top:12px;right:12px;font-size:13px;font-weight:600;background:rgba(9,10,12,.86);padding:3px 10px;border-radius:6px}
+.event-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.event-body h3{font-size:18px;margin-bottom:8px}
+.event-body p{font-size:15px;color:var(--tm);line-height:1.55;margin-bottom:16px}
+.event-meta{font-size:14px;font-weight:600;color:var(--y);display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:auto}
+.event-card:first-child{grid-column:1/-1;flex-direction:row}
+.event-card:first-child .event-img{flex:0 0 62%}
+.event-card:first-child .event-body{padding:44px;justify-content:center}
+.event-card:first-child h3{font-size:32px;margin-bottom:14px}
+.event-card:first-child p{font-size:17px;margin-bottom:24px}
+.event-card:first-child .event-meta{margin-top:0;font-size:16px}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:250px;gap:14px}
+.g-item{border-radius:14px;position:relative;cursor:zoom-in;overflow:hidden;background:var(--panel)}
 .g-item:nth-child(1){grid-column:span 2;grid-row:span 2}
-.g-item img{width:100%;height:100%;object-fit:cover;display:block}
-.g-text{position:absolute;bottom:12px;left:12px;font-size:12px;font-weight:600;color:var(--ts);background:rgba(255,255,255,.9);padding:4px 12px;border-radius:4px}
-.lightbox{position:fixed;inset:0;background:rgba(10,10,10,.94);z-index:1000;display:flex;align-items:center;justify-content:center;padding:48px;cursor:zoom-out;opacity:0;pointer-events:none;transition:opacity .25s}
-.lightbox.open{opacity:1;pointer-events:auto}
-.lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5);transform:scale(.92);transition:transform .35s cubic-bezier(.16,1,.3,1)}
-.lightbox.open img{transform:scale(1)}
-.lightbox-close{position:absolute;top:24px;right:24px;width:42px;height:42px;background:rgba(255,255,255,.1);border:none;border-radius:50%;color:#fff;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
-.lightbox-close:hover{background:rgba(255,255,255,.2)}
-.lightbox-caption{position:absolute;bottom:24px;left:0;right:0;text-align:center;font-size:13px;color:rgba(255,255,255,.7);letter-spacing:.3px}
+.g-item:nth-child(2),.g-item:nth-child(5),.g-item:nth-child(6){grid-column:span 2}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.g-text{position:absolute;inset:auto 0 0;padding:44px 18px 14px;font-size:15px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.82))}
+.lightbox{position:fixed;inset:0;background:rgba(5,6,8,.95);z-index:1000;display:flex;align-items:center;justify-content:center;padding:64px 24px;cursor:zoom-out;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{max-height:100%;object-fit:contain;border-radius:10px}
+.lightbox-close{position:absolute;top:14px;right:18px;width:46px;height:46px;background:#22262e;border-radius:50%;font-size:24px;line-height:1}
+.lightbox-close:hover{background:var(--y);color:#111}
+.lightbox-caption{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:15px;color:var(--ts)}
 
-#skills{border-bottom:1px solid var(--border)}
-.skills-list{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.skills-sub{font-family:var(--serif);font-size:22px;font-weight:400;margin:48px 0 20px}
-.skill-item{padding:28px;background:var(--white);border:1px solid var(--border);border-radius:8px;transition:box-shadow .2s}
-.skill-item:hover{box-shadow:0 4px 16px rgba(0,0,0,.04)}
-.skill-item h3{font-size:15px;font-weight:700;margin-bottom:8px}
-.skill-item p{font-size:13px;color:var(--tm);line-height:1.6}
+.skills-list{display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px}
+.skill-item{padding:24px 0;border-top:1px solid var(--line)}
+.skill-item h3{font-size:18px;margin-bottom:8px}
+.skill-item p{font-size:15px;color:var(--tm);line-height:1.55}
+.skills-sub{font-size:26px;margin:56px 0 20px}
+.tool-row{display:grid;grid-template-columns:230px 1fr;gap:24px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.tool-row h4{font-size:16px;font-weight:600}
+.tool-row .exp-tags{margin:0}
 
-#education{border-bottom:1px solid var(--border)}
-.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.edu-block h3{font-family:var(--serif);font-size:22px;margin-bottom:20px;font-weight:400}
-.edu-item{padding:20px 0;border-top:1px solid var(--border)}
-.edu-item:first-of-type{border-top:none;padding-top:0}
-.edu-item h4{font-size:15px;font-weight:700;margin-bottom:4px}
-.edu-item p{font-size:13px;color:var(--tm);margin-bottom:2px}
-.edu-item span{font-size:12px;color:var(--tl)}
-.cert-list{display:flex;flex-direction:column;gap:10px}
-.cert-list li{font-size:14px;color:var(--ts);padding:12px 16px;background:var(--white);border:1px solid var(--border);border-radius:6px;list-style:none;display:flex;align-items:center;gap:10px}
-.cert-list li::before{content:"";width:6px;height:6px;background:var(--text);border-radius:50%;flex-shrink:0}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.edu-block h3{font-size:22px;margin-bottom:18px}
+.edu-item,.cert-list li{padding:18px 0;border-top:1px solid var(--line)}
+.edu-item h4{font-size:17px;font-weight:600;margin-bottom:4px}
+.edu-item p,.edu-item span{font-size:15px;color:var(--tm)}
+.cert-list{list-style:none}
+.cert-list li{font-weight:500}
 
-#contact{padding-bottom:48px;max-width:640px;margin:0 auto}
-.contact-left p{font-size:16px;color:var(--tm);margin-bottom:36px;line-height:1.7}
-.contact-list{list-style:none;display:flex;flex-direction:column;gap:12px}
-.contact-list a{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:8px;font-size:14px;color:var(--ts);transition:border .2s}
-.contact-list a:hover{border-color:var(--text)}
-.ci{width:36px;height:36px;background:var(--soft);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+#contact{background:var(--y);color:#111;padding:104px 0}
+#contact .r{display:grid;grid-template-columns:1fr 1fr;gap:28px 72px;align-items:start}
+#contact .s-label{color:#111;margin:0 0 10px}
+#contact .s-title{font-size:clamp(44px,7vw,84px)}
+.contact-left p{font-size:18px;max-width:46ch;margin-top:24px}
+.contact-list{list-style:none;border-top:2px solid #111}
+.contact-list a{display:flex;align-items:center;gap:16px;padding:17px 4px;border-bottom:1px solid rgba(0,0,0,.3);font-size:18px;font-weight:600;overflow-wrap:anywhere;transition:padding .2s}
+.contact-list a:hover{padding-left:14px}
+#contact :focus-visible{outline-color:#111}
+.ci{width:26px;text-align:center;flex:none;font-family:system-ui,sans-serif}
+.float{display:none}
+footer{padding:30px 0;text-align:center}
+footer p{font-size:14px;color:var(--tm)}
 
-footer{padding:32px 0;border-top:1px solid var(--border);text-align:center}
-footer p{font-size:13px;color:var(--tl)}
-
-.r{opacity:0;transform:translateY(20px);transition:all .6s cubic-bezier(.16,1,.3,1)}
-.r.v{opacity:1;transform:translateY(0)}
+.js .r{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s cubic-bezier(.16,1,.3,1),border-color .25s,box-shadow .25s}
+.js .r.v{opacity:1;transform:none}
 
 @media(max-width:980px){
-  .events-grid{grid-template-columns:repeat(2,1fr)}
-  .skills-list{grid-template-columns:repeat(2,1fr)}
+  .skills-list{grid-template-columns:1fr 1fr}
+  .event-card{grid-column:span 3}
+  .event-card:last-child{grid-column:1/-1}
+  .event-card:first-child .event-body{padding:26px}
+  .event-card:first-child h3{font-size:24px}
+  .event-card:first-child p{font-size:15px}
+  .hero-inner{max-width:52%}
+  .hero h1{font-size:clamp(34px,5vw,46px)}
+  .small{grid-template-columns:repeat(3,1fr)}
+  .about-grid,#contact .r{grid-template-columns:1fr;gap:36px}
+  .exp-item{grid-template-columns:1fr;gap:8px}
 }
 @media(max-width:860px){
   .nav-links,.nav-contact{display:none}
   .hamburger,.nav-contact-m{display:block}
-  nav.open .nav-links{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:rgba(250,250,249,.98);padding:20px 32px;gap:16px;border-bottom:1px solid var(--border)}
-  .hero h1{font-size:36px}
-  .hero-row{grid-template-columns:repeat(2,1fr);gap:24px 32px}
-  .about-grid{grid-template-columns:1fr;gap:32px}
-  .about-photo{max-width:280px}
-  .exp-item{grid-template-columns:1fr;gap:12px;padding:32px 0}
-  .exp-date{padding-top:0}
-  .events-grid{grid-template-columns:1fr}
-  .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
-  .g-item:nth-child(1){grid-column:span 2;grid-row:span 1}
-  .skills-list{grid-template-columns:1fr}
-  .edu-grid{grid-template-columns:1fr;gap:24px}
+  nav.open .nav-links{display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--bg);padding:12px 32px 20px;gap:0;border-bottom:1px solid var(--line)}
+  .nav-links a{display:block;padding:11px 0;font-size:16px}
+  .float{display:block;position:fixed;z-index:90;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--y);color:#111;font-weight:700;padding:13px 24px;border-radius:99px;box-shadow:0 6px 24px rgba(0,0,0,.6);transition:opacity .25s,visibility .25s}
+  .float.off{opacity:0;visibility:hidden}
 }
-@media(max-width:500px){
-  .hero-row{grid-template-columns:repeat(2,1fr);gap:20px 24px}
-  .hero-stat span{font-size:24px}
-  .gallery-grid{grid-template-columns:1fr}
-  .g-item:nth-child(1){grid-column:span 1}
-  .about-meta{grid-template-columns:1fr}
+@media(max-width:700px){
+  .wrap{padding:0 20px}
+  section{padding:48px 0}
+  .hero{min-height:0;padding:min(76vw,400px) 0 56px}
+  .hero-photo{width:100%;top:64px;bottom:auto;height:min(82vw,420px);-webkit-mask:linear-gradient(0deg,transparent,#000 50%);mask:linear-gradient(0deg,transparent,#000 50%)}
+  .hero-inner{max-width:none}
+  .hero h1{font-size:clamp(34px,10vw,46px)}
+  .hero canvas{opacity:.5}
+  .hero-label{font-size:16px;margin-bottom:14px}
+  .hero-desc{font-size:17px}
+  .big{grid-template-columns:1fr}
+  .big .hero-stat{padding:22px 0}
+  .big .hero-stat+.hero-stat{border-left:0;border-top:1px solid var(--line)}
+  .big span{font-size:60px}
+  .small,.edu-grid{gap:24px;grid-template-columns:1fr 1fr}
+  .events-grid,.skills-list,.edu-grid{grid-template-columns:1fr}
+  .event-card:nth-child(n){grid-column:auto}
+  .event-card:first-child{flex-direction:column}
+  .event-card:first-child .event-img{flex:none}
+  .event-card:first-child .event-body{padding:22px}
+  .event-card:first-child h3{font-size:21px}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:190px;gap:10px}
+  .g-item:nth-child(1){grid-row:auto}
+  .timeline{padding-left:32px}
+  .exp-item::before{left:-32px}
+  .tool-row{grid-template-columns:1fr;gap:12px}
+  .about-text p{font-size:16px}
 }
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+  .js .r{opacity:1;transform:none}
+}
+@media print{.js .r{opacity:1;transform:none}.js .exp-bullets li{display:list-item!important}.float,.more,nav{display:none!important}}
 </style>
 </head>
 <body>
@@ -177,44 +244,55 @@ footer p{font-size:13px;color:var(--tl)}
       <li class="nav-contact-m"><a href="#contact">Contact</a></li>
     </ul>
     <a href="#contact" class="nav-contact">Contact</a>
-    <button class="hamburger" onclick="document.getElementById('nb').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
 <section class="hero">
+  <canvas aria-hidden="true"></canvas>
+  <div class="hero-photo"><img src="img/stage.webp" alt="Jitendra Naik speaking on stage at BNB Hack Bengaluru" width="1500" height="1000"/></div>
   <div class="wrap"><div class="hero-inner">
-    <p class="hero-label">Web3 Community, Event & Growth Manager</p>
+    <p class="hero-label"><strong>Jitendra Naik</strong><br>Web3 Community, Event & Growth Manager</p>
     <h1>Building communities that move ecosystems forward</h1>
     <p class="hero-desc">7+ years scaling blockchain ecosystems from zero to millions. Most recently drove community growth and event operations at BNB Chain. Previously at NEAR Foundation, Palmswap, Bridge Network, and Mina Foundation.</p>
-    <div class="hero-row">
+    <div class="btns"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#experience">View experience</a></div>
+  </div></div>
+</section>
+
+<section class="stats" aria-label="Key numbers">
+  <div class="wrap">
+    <div class="big">
       <div class="hero-stat"><span>5M+</span><p>Wallets Onboarded</p></div>
       <div class="hero-stat"><span>700K+</span><p>Followers Grown</p></div>
       <div class="hero-stat"><span>15M+</span><p>Impressions via Influencers</p></div>
+    </div>
+    <div class="small">
       <div class="hero-stat"><span>$1M+</span><p>Liquidity Pool Built</p></div>
       <div class="hero-stat"><span>40,000+</span><p>Palmswap Users Grown</p></div>
       <div class="hero-stat"><span>60,000+</span><p>Bridge Network Members</p></div>
       <div class="hero-stat"><span>1,200+</span><p>Project Leads Onboarded</p></div>
       <div class="hero-stat"><span>150+</span><p>KOLs &amp; Influencers</p></div>
     </div>
-  </div></div>
+  </div>
 </section>
 
 <section id="about">
   <div class="wrap"><div class="about-grid">
-    <div class="about-photo r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/WhatsApp%20Image%202026-05-21%20at%208.16.52%20PM.jpeg" alt="Jitendra Naik" loading="lazy"/></div>
     <div class="r">
       <p class="s-label">About</p>
-      <h2 class="s-title" style="margin-bottom:28px">Community, event and growth leader based in India</h2>
-      <div class="about-text">
-        <p>Most recently at BNB Chain, I drove community growth and event operations. I was the primary POC for Binance Blockchain Week 2025 and managed end-to-end event delivery: sponsor sales, venue sourcing, vendor negotiations, KOL speaker management, event marketing, and ROI reporting. Along the way I ran 5 IRL hackathons, onboarded 450+ project founders, and managed 150+ KOLs and ecosystem partners whose campaigns generated 15M+ impressions.</p>
-        <p>Across 7+ years in Web3, I've scaled ecosystems from zero to millions: 5M+ wallets onboarded and 700K+ followers grown at NEAR Foundation, 40,000+ users (40,000% growth) and a $1M+ liquidity pool at Palmswap, 60,000+ members (62,000% growth) at Bridge Network, and 1,200+ project leads over my career.</p>
-        <p>My work spans community strategy, ambassador programs, conference production and sponsorship management, hackathons, crisis communications, and data-driven KPI dashboards.</p>
-      </div>
+      <h2 class="s-title">Community, event and growth leader based in India</h2>
       <div class="about-meta">
         <div class="about-meta-item"><label>Location</label><span>Bhubaneswar, Odisha, India</span></div>
         <div class="about-meta-item"><label>Education</label><span>B.Tech + IIM Rohtak</span></div>
         <div class="about-meta-item"><label>Focus</label><span>Web3 Community, Events & Growth</span></div>
         <div class="about-meta-item"><label>Languages</label><span>English, Hindi, Odia</span></div>
+      </div>
+    </div>
+    <div class="r">
+      <div class="about-text">
+        <p>Most recently at BNB Chain, I drove community growth and event operations. I was the primary POC for Binance Blockchain Week 2025 and managed end-to-end event delivery: sponsor sales, venue sourcing, vendor negotiations, KOL speaker management, event marketing, and ROI reporting. Along the way I ran 5 IRL hackathons, onboarded 450+ project founders, and managed 150+ KOLs and ecosystem partners whose campaigns generated 15M+ impressions.</p>
+        <p>Across 7+ years in Web3, I've scaled ecosystems from zero to millions: 5M+ wallets onboarded and 700K+ followers grown at NEAR Foundation, 40,000+ users (40,000% growth) and a $1M+ liquidity pool at Palmswap, 60,000+ members (62,000% growth) at Bridge Network, and 1,200+ project leads over my career.</p>
+        <p>My work spans community strategy, ambassador programs, conference production and sponsorship management, hackathons, crisis communications, and data-driven KPI dashboards.</p>
       </div>
     </div>
   </div></div>
@@ -223,7 +301,8 @@ footer p{font-size:13px;color:var(--tl)}
 <section id="experience">
   <div class="wrap">
     <div class="s-head"><div><p class="s-label">Experience</p><h2 class="s-title">Where I've worked</h2></div></div>
-    <div>
+    <div class="timeline">
+      <div class="t-fill" aria-hidden="true"></div>
       <div class="exp-item r">
         <div class="exp-date">Mar 2025 - Nov 2026</div>
         <div>
@@ -231,15 +310,16 @@ footer p{font-size:13px;color:var(--tl)}
           <div class="exp-company">BNB Chain &middot; World's most-used smart-contract chain</div>
           <p class="exp-summary">Drove community growth and event operations for BNB Chain, covering conferences, hackathons, sponsors, KOLs, ambassadors, and ecosystem development across global regions.</p>
           <ul class="exp-bullets">
-            <li>Served as the <strong>primary POC for Binance Blockchain Week 2025</strong>, representing BNB Chain end-to-end: venue sourcing and vendor negotiations, sponsor and partner management, KOL speaker coordination, logistics, event marketing to drive registrations, and post-event ROI reporting. Engaged <strong>2,500+ attendees</strong>.</li>
+            <li class="top">Served as the <strong>primary POC for Binance Blockchain Week 2025</strong>, representing BNB Chain end-to-end: venue sourcing and vendor negotiations, sponsor and partner management, KOL speaker coordination, logistics, event marketing to drive registrations, and post-event ROI reporting. Engaged <strong>2,500+ attendees</strong>.</li>
             <li>Owned <strong>sponsor revenue tracking and ROI reporting</strong> for hackathons and ecosystem events. Built event profitability formulas, managed sponsor deliverables, and reported outcomes with detailed attendance, revenue, and pipeline-influenced summaries.</li>
-            <li>Organized <strong>5 IRL hackathons and 2 ecosystem events</strong> with full ownership from sponsor outreach to event-day execution, onboarding <strong>450+ project founders</strong> and engaging <strong>1,000+ senior developers</strong>. Managed event budgets, vendor contracts, and merchandise logistics across international venues.</li>
-            <li>Identified, onboarded, and managed <strong>150+ blockchain influencers and ecosystem partners</strong>. Sourced and coordinated KOL speakers for conferences and side events. Built creator-led campaigns generating <strong>15M+ cumulative impressions</strong>.</li>
+            <li class="top">Organized <strong>5 IRL hackathons and 2 ecosystem events</strong> with full ownership from sponsor outreach to event-day execution, onboarding <strong>450+ project founders</strong> and engaging <strong>1,000+ senior developers</strong>. Managed event budgets, vendor contracts, and merchandise logistics across international venues.</li>
+            <li class="top">Identified, onboarded, and managed <strong>150+ blockchain influencers and ecosystem partners</strong>. Sourced and coordinated KOL speakers for conferences and side events. Built creator-led campaigns generating <strong>15M+ cumulative impressions</strong>.</li>
             <li>Led community growth strategy through monthly content calendars, regional engagement plans, and ecosystem campaigns, driving a <strong>35%+ increase in community engagement</strong> across Twitter/X and Telegram.</li>
             <li>Sourced and onboarded <strong>500+ qualified ecosystem leads</strong> through targeted outreach, founder networking, and strategic lead-generation initiatives.</li>
             <li>Revamped the global <strong>BNB Martians ambassador program</strong> with 51 ambassadors across multiple regions, generating <strong>50K-100K monthly reach</strong> on X.</li>
             <li>Executed <strong>20+ AMAs, 20+ X Spaces, 20+ quizzes, 30+ polls</strong>, and meme-driven campaigns, generating <strong>300K+ reach</strong> across BNB Chain accounts.</li>
           </ul>
+          <button class="more" type="button" aria-expanded="false">Show all 8 results</button>
           <div class="exp-tags"><span class="exp-tag">Binance Blockchain Week 2025</span><span class="exp-tag">5 Hackathons</span><span class="exp-tag">450+ Founders</span><span class="exp-tag">150+ KOLs</span><span class="exp-tag">15M+ Impressions</span><span class="exp-tag">35%+ Engagement</span><span class="exp-tag">500+ Leads</span><span class="exp-tag">Sponsor ROI Reporting</span></div>
         </div>
       </div>
@@ -250,17 +330,18 @@ footer p{font-size:13px;color:var(--tl)}
           <div class="exp-company">Palmswap &middot; Acquired by Foxify.trade</div>
           <p class="exp-summary">Led community, growth, and KOL strategy at a perpetuals DEX, scaling from zero to acquisition.</p>
           <ul class="exp-bullets">
-            <li>Grew the active user base from <strong>zero to 40,000+</strong> over 1.6 years by collaborating with 20 prominent influencers and opinion leaders on targeted engagement initiatives.</li>
-            <li>Launched <strong>48 cross-collaboration events</strong> with trader communities and industry influencers, averaging <strong>2,000+ participants per event</strong>.</li>
+            <li class="top">Grew the active user base from <strong>zero to 40,000+</strong> over 1.6 years by collaborating with 20 prominent influencers and opinion leaders on targeted engagement initiatives.</li>
+            <li class="top">Launched <strong>48 cross-collaboration events</strong> with trader communities and industry influencers, averaging <strong>2,000+ participants per event</strong>.</li>
             <li>Negotiated <strong>8 strategic DeFi partnerships</strong> that increased platform transactions by <strong>20,000 within a single quarter</strong> through collaborative marketing.</li>
             <li>Led a team of 3 and managed 4 moderators. Refined community management processes, resulting in a <strong>36% increase in active members</strong>.</li>
-            <li>Designed and promoted the <strong>Palmswap Liquidity Pool program</strong>, achieving over <strong>$1M USDT</strong> in the liquidity pool through KOL and influencer leverage.</li>
+            <li class="top">Designed and promoted the <strong>Palmswap Liquidity Pool program</strong>, achieving over <strong>$1M USDT</strong> in the liquidity pool through KOL and influencer leverage.</li>
             <li>Executed the crisis communication plan during a <strong>million-dollar cyber incident</strong>, retaining <strong>80% of active users</strong> and reducing support ticket volume by 25%.</li>
             <li>Redesigned marketing campaigns through engagement metric analysis, improving <strong>CTR by 25%</strong> and <strong>conversions by 15%</strong>.</li>
             <li>Implemented an <strong>AI-driven chatbot</strong> that cut support response time by <strong>50%</strong> and boosted customer satisfaction.</li>
             <li>Ran targeted Zealy quests integrating <strong>2,500+ traders and stakers</strong>, increasing platform activity by 35%.</li>
             <li>Designed a <strong>POAP reward system</strong> with engaging mechanics that grew loyal users by 15% and lifted retention by 25% over a quarter.</li>
           </ul>
+          <button class="more" type="button" aria-expanded="false">Show all 10 results</button>
           <div class="exp-tags"><span class="exp-tag">40,000+ Users</span><span class="exp-tag">48 Events</span><span class="exp-tag">$1M+ Liquidity</span><span class="exp-tag">8 DeFi Partnerships</span><span class="exp-tag">Crisis Comms</span><span class="exp-tag">25% CTR Lift</span><span class="exp-tag">AI Chatbot</span><span class="exp-tag">POAP System</span></div>
         </div>
       </div>
@@ -271,13 +352,14 @@ footer p{font-size:13px;color:var(--tl)}
           <div class="exp-company">Bridge Network &middot; Cross-chain bridge protocol (FTX-collapse era)</div>
           <p class="exp-summary">Joined during the FTX fallout and built the community from zero through airdrops, incentives, and KOL collaborations.</p>
           <ul class="exp-bullets">
-            <li>Grew the community from <strong>zero to 60,000+ members</strong> by collaborating with KOLs, influencers, local Web3 communities, and agencies through airdrops and incentivized campaigns.</li>
-            <li>Administered activation campaigns and incentive structures generating <strong>$500K in transaction volume</strong> during the first month of testnet.</li>
+            <li class="top">Grew the community from <strong>zero to 60,000+ members</strong> by collaborating with KOLs, influencers, local Web3 communities, and agencies through airdrops and incentivized campaigns.</li>
+            <li class="top">Administered activation campaigns and incentive structures generating <strong>$500K in transaction volume</strong> during the first month of testnet.</li>
             <li>Managed <strong>20+ global community chapters</strong>, organized <strong>30+ IRL events</strong>, and onboarded <strong>50+ ecosystem partners</strong>.</li>
-            <li>Secured <strong>30+ DeFi and L1 strategic partnerships</strong>, driving a 20% increase in visibility and a <strong>45% increase in bridge transactions</strong>.</li>
+            <li class="top">Secured <strong>30+ DeFi and L1 strategic partnerships</strong>, driving a 20% increase in visibility and a <strong>45% increase in bridge transactions</strong>.</li>
             <li>Launched an ambassador program recruiting <strong>50+ influencers</strong>, resulting in a 25% increase in brand mentions across social platforms.</li>
             <li>Built a gamified XP, reputation, and leveling system via Discord bots, lifting <strong>daily chat messages by 35%</strong>.</li>
           </ul>
+          <button class="more" type="button" aria-expanded="false">Show all 6 results</button>
           <div class="exp-tags"><span class="exp-tag">60,000+ Members</span><span class="exp-tag">$500K Testnet Volume</span><span class="exp-tag">30+ IRL Events</span><span class="exp-tag">30+ Partnerships</span><span class="exp-tag">50+ Influencers</span><span class="exp-tag">Gamified XP</span></div>
         </div>
       </div>
@@ -289,16 +371,17 @@ footer p{font-size:13px;color:var(--tl)}
           <p class="exp-summary">Acted as the operational backbone of NEAR's global community: guild liaison, event lead, and driver of education campaigns that led to millions of wallet creations.</p>
           <ul class="exp-bullets">
             <li>Served as liaison between NEAR Foundation and <strong>130+ Guilds</strong>, coordinating fund processing, strategy development, and brand alignment across a global ecosystem.</li>
-            <li>Led the <strong>1000 Teacher Education Campaign</strong> leveraging local communities and PR networks, resulting in <strong>5M+ NEAR wallet creations</strong>.</li>
+            <li class="top">Led the <strong>1000 Teacher Education Campaign</strong> leveraging local communities and PR networks, resulting in <strong>5M+ NEAR wallet creations</strong>.</li>
             <li>Directed <strong>60+ educational, developer onboarding, and ecosystem events</strong> attracting <strong>15,000+ participants</strong> with 90% positive feedback. Managed venue bookings, vendor negotiations, sponsor relationships, and event logistics across India, Japan, and Europe.</li>
-            <li>Influenced growth of <strong>700,000+ Twitter followers</strong> by leading 130+ community guilds, directly adding 200,000 community members.</li>
-            <li>Led NEAR accelerator programs in <strong>India, Japan, and Europe</strong> with LumosLAB, onboarding <strong>200+ startups</strong> and awarding grants to 25 projects.</li>
+            <li class="top">Influenced growth of <strong>700,000+ Twitter followers</strong> by leading 130+ community guilds, directly adding 200,000 community members.</li>
+            <li class="top">Led NEAR accelerator programs in <strong>India, Japan, and Europe</strong> with LumosLAB, onboarding <strong>200+ startups</strong> and awarding grants to 25 projects.</li>
             <li>Authored <strong>200+ educational articles</strong> through ambassadors and community authors, driving a <strong>200% traffic surge</strong> and 25% developer growth.</li>
             <li>Onboarded <strong>2,000+ developers</strong> in a year through university collaborations, hackathons, and developer-focused events.</li>
             <li>Raised <strong>$50,000 for Polygon's Crypto COVID-19 Relief Fund</strong> using NEAR DAO tools (AstroDAO, multisig wallets).</li>
             <li>Led a team of 15 moderators, BD reps, and incubators; built Open Web Sandbox (OWS) program generating <strong>5,000+ ecosystem contributions</strong>.</li>
             <li>Deployed automated moderation bots across Telegram, Discord, and Reddit, reducing spam and phishing incidents by <strong>50%</strong>.</li>
           </ul>
+          <button class="more" type="button" aria-expanded="false">Show all 10 results</button>
           <div class="exp-tags"><span class="exp-tag">5M+ Wallets</span><span class="exp-tag">700K+ Followers</span><span class="exp-tag">130+ Guilds</span><span class="exp-tag">200+ Startups</span><span class="exp-tag">60+ Events</span><span class="exp-tag">15,000+ Participants</span><span class="exp-tag">200+ Articles</span><span class="exp-tag">2,000+ Developers</span><span class="exp-tag">$50K Raised</span><span class="exp-tag">5K+ Contributions</span></div>
         </div>
       </div>
@@ -309,9 +392,9 @@ footer p{font-size:13px;color:var(--tl)}
           <div class="exp-company">Mina Foundation &middot; Lightweight L1 protocol</div>
           <p class="exp-summary">Built Mina's regional community through KOL partnerships, contests, and university programs.</p>
           <ul class="exp-bullets">
-            <li>Drove a <strong>60% increase in active community members</strong> within one year through targeted engagement strategies and regional KOL collaboration.</li>
-            <li>Achieved <strong>120% community engagement growth</strong> and a 39% increase in event participation through regular contests and educational webinars.</li>
-            <li>Organized webinars and IRL events with universities and local communities, attracting <strong>1,500+ participants</strong> for education and node operation training.</li>
+            <li class="top">Drove a <strong>60% increase in active community members</strong> within one year through targeted engagement strategies and regional KOL collaboration.</li>
+            <li class="top">Achieved <strong>120% community engagement growth</strong> and a 39% increase in event participation through regular contests and educational webinars.</li>
+            <li class="top">Organized webinars and IRL events with universities and local communities, attracting <strong>1,500+ participants</strong> for education and node operation training.</li>
           </ul>
           <div class="exp-tags"><span class="exp-tag">60% Member Growth</span><span class="exp-tag">120% Engagement</span><span class="exp-tag">1,500+ Participants</span></div>
         </div>
@@ -324,12 +407,12 @@ footer p{font-size:13px;color:var(--tl)}
   <div class="wrap">
     <div class="s-head"><div><p class="s-label">Highlights</p><h2 class="s-title">Flagship initiatives</h2></div></div>
     <div class="events-grid">
-      <a class="event-card r" href="https://x.com/BNBCHAIN/status/1996716262659952888?s=20" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/maxresdefault.jpg" alt="Binance Blockchain Week 2025" loading="lazy"/><div class="event-badge">BNB Chain</div></div><div class="event-body"><h3>Binance Blockchain Week 2025</h3><p>Primary POC representing BNB Chain end-to-end: venue and vendors, sponsors and partners, KOL speakers, event marketing, and post-event ROI reporting.</p><div class="event-meta"><span>2,500+ attendees</span><span>2,000+ merch</span></div></div></a>
-      <div class="event-card r"><div class="event-img"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/opengraph.png" alt="BNB Chain IRL Hackathons" loading="lazy"/><div class="event-badge">BNB Chain</div></div><div class="event-body"><h3>BNB Chain IRL Hackathons</h3><p>Organized 5 IRL hackathons and 2 ecosystem events, with full ownership from sponsor outreach to event-day execution across international venues.</p><div class="event-meta"><span>450+ founders</span><span>1,000+ devs</span></div></div></div>
-      <a class="event-card r" href="https://www.near.org/blog/near-education-1000-teachers-program" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/assets2F0b18b530b3e943cbb25bcc40f59bee492Fabe4da9e0d254f1984b3e05123168126.webp" alt="1000 Teacher Education Campaign" loading="lazy"/><div class="event-badge">NEAR</div></div><div class="event-body"><h3>1000 Teacher Education Campaign</h3><p>Landmark Web3 education campaign leveraging local communities and PR networks. One of NEAR's most successful onboarding initiatives.</p><div class="event-meta"><span>Global reach</span><span>5M+ wallets</span></div></div></a>
-      <a class="event-card r" href="https://medium.com/nearprotocol/the-near-india-accelerator-is-here-to-help-your-blockchain-startup-scale-up-d93abd11ccd2" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/1_bG-fHu55ibcMpZ6NFWTkVg.jpg" alt="NEAR Accelerator programs" loading="lazy"/><div class="event-badge">NEAR</div></div><div class="event-body"><h3>NEAR Accelerator (India / Japan / EU)</h3><p>Co-led regional accelerator programs in partnership with LumosLAB, onboarding founders and awarding ecosystem grants.</p><div class="event-meta"><span>200+ startups</span><span>25 grants</span></div></div></a>
-      <a class="event-card r" href="https://palmswap.medium.com/introducing-plp-event-rewards-registration-in-3-days-open-26bc7019fdce" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/1_wqb8foXdfND4zgRqwAgKbA.webp" alt="Palmswap PLP Liquidity Program" loading="lazy"/><div class="event-badge">Palmswap</div></div><div class="event-body"><h3>PLP Liquidity Program</h3><p>Designed and launched the Palmswap Liquidity Pool. Engineered a KOL-driven activation that brought $1M+ USDT into the protocol.</p><div class="event-meta"><span>$1M+ TVL</span><span>KOL-led</span></div></div></a>
-      <a class="event-card r" href="https://x.com/BNBCHAIN/status/1935306668537168193?s=20" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/GtuXKGuaQAIHrGa.jpeg" alt="BNB Martians Ambassador Program" loading="lazy"/><div class="event-badge">BNB Chain</div></div><div class="event-body"><h3>BNB Martians Ambassador Program</h3><p>Revamped the global volunteer ambassador program, reactivating 51 ambassadors across regions to power coordinated amplification on X.</p><div class="event-meta"><span>51 ambassadors</span><span>50K-100K/mo reach</span></div></div></a>
+      <a class="event-card r" href="https://x.com/BNBCHAIN/status/1996716262659952888?s=20" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="img/blockchain-week.webp" width="1280" height="720" alt="Binance Blockchain Week 2025" loading="lazy"/><div class="event-badge">BNB Chain</div></div><div class="event-body"><h3>Binance Blockchain Week 2025</h3><p>Primary POC representing BNB Chain end-to-end: venue and vendors, sponsors and partners, KOL speakers, event marketing, and post-event ROI reporting.</p><div class="event-meta"><span>2,500+ attendees</span><span>2,000+ merch</span></div></div></a>
+      <div class="event-card r"><div class="event-img"><img src="img/bnb-hackathons.webp" width="1500" height="844" alt="BNB Chain IRL Hackathons" loading="lazy"/><div class="event-badge">BNB Chain</div></div><div class="event-body"><h3>BNB Chain IRL Hackathons</h3><p>Organized 5 IRL hackathons and 2 ecosystem events, with full ownership from sponsor outreach to event-day execution across international venues.</p><div class="event-meta"><span>450+ founders</span><span>1,000+ devs</span></div></div></div>
+      <a class="event-card r" href="https://www.near.org/blog/near-education-1000-teachers-program" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="img/near-education.webp" width="1400" height="700" alt="1000 Teacher Education Campaign" loading="lazy"/><div class="event-badge">NEAR</div></div><div class="event-body"><h3>1000 Teacher Education Campaign</h3><p>Landmark Web3 education campaign leveraging local communities and PR networks. One of NEAR's most successful onboarding initiatives.</p><div class="event-meta"><span>Global reach</span><span>5M+ wallets</span></div></div></a>
+      <a class="event-card r" href="https://medium.com/nearprotocol/the-near-india-accelerator-is-here-to-help-your-blockchain-startup-scale-up-d93abd11ccd2" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="img/near-accelerator.webp" width="1200" height="626" alt="NEAR Accelerator programs" loading="lazy"/><div class="event-badge">NEAR</div></div><div class="event-body"><h3>NEAR Accelerator (India / Japan / EU)</h3><p>Co-led regional accelerator programs in partnership with LumosLAB, onboarding founders and awarding ecosystem grants.</p><div class="event-meta"><span>200+ startups</span><span>25 grants</span></div></div></a>
+      <a class="event-card r" href="https://palmswap.medium.com/introducing-plp-event-rewards-registration-in-3-days-open-26bc7019fdce" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="img/palmswap-plp.webp" width="1400" height="789" alt="Palmswap PLP Liquidity Program" loading="lazy"/><div class="event-badge">Palmswap</div></div><div class="event-body"><h3>PLP Liquidity Program</h3><p>Designed and launched the Palmswap Liquidity Pool. Engineered a KOL-driven activation that brought $1M+ USDT into the protocol.</p><div class="event-meta"><span>$1M+ TVL</span><span>KOL-led</span></div></div></a>
+      <a class="event-card r" href="https://x.com/BNBCHAIN/status/1935306668537168193?s=20" target="_blank" rel="noopener noreferrer"><div class="event-img"><img src="img/bnb-martians.webp" width="1500" height="844" alt="BNB Martians Ambassador Program" loading="lazy"/><div class="event-badge">BNB Chain</div></div><div class="event-body"><h3>BNB Martians Ambassador Program</h3><p>Revamped the global volunteer ambassador program, reactivating 51 ambassadors across regions to power coordinated amplification on X.</p><div class="event-meta"><span>51 ambassadors</span><span>50K-100K/mo reach</span></div></div></a>
     </div>
   </div>
 </section>
@@ -338,12 +421,12 @@ footer p{font-size:13px;color:var(--tl)}
   <div class="wrap">
     <div class="s-head"><div><p class="s-label">Moments</p><h2 class="s-title">Gallery</h2></div></div>
     <div class="gallery-grid">
-      <div class="g-item r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/G7V-NAaXQAAf71s.jpeg" alt="Blockchain Week" loading="lazy"/><div class="g-text">Blockchain Week</div></div>
-      <div class="g-item r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/G7f2wDLbsAAGO_Q.jpeg" alt="Hackathon" loading="lazy"/><div class="g-text">Hackathon</div></div>
-      <div class="g-item r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/G71g5iBXIAEU5AN.jpeg" alt="BNB Meetup" loading="lazy"/><div class="g-text">BNB Meetup</div></div>
-      <div class="g-item r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/G7XC19RWEAAsykv.jpeg" alt="Team" loading="lazy"/><div class="g-text">Team</div></div>
-      <div class="g-item r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/G7-9agwaQAASvhN.jpeg" alt="Developer Meetup" loading="lazy"/><div class="g-text">Developer Meetup</div></div>
-      <div class="g-item r"><img src="https://raw.githubusercontent.com/jiten123321/cv-pic/main/G06oJ6dXMAAoQkC.jpg" alt="Networking Event" loading="lazy"/><div class="g-text">Networking Event</div></div>
+      <div class="g-item r"><img src="img/blockchain-week-gallery.webp" width="1500" height="1099" alt="Blockchain Week" loading="lazy"/><div class="g-text">Blockchain Week</div></div>
+      <div class="g-item r"><img src="img/hackathon.webp" width="1500" height="1000" alt="Hackathon" loading="lazy"/><div class="g-text">Hackathon</div></div>
+      <div class="g-item r"><img src="img/bnb-meetup.webp" width="1500" height="1125" alt="BNB Meetup" loading="lazy"/><div class="g-text">BNB Meetup</div></div>
+      <div class="g-item r"><img src="img/team.webp" width="768" height="1024" alt="Team" loading="lazy"/><div class="g-text">Team</div></div>
+      <div class="g-item r"><img src="img/developer-meetup.webp" width="1500" height="1000" alt="Developer Meetup" loading="lazy"/><div class="g-text">Developer Meetup</div></div>
+      <div class="g-item r"><img src="img/networking-event.webp" width="1200" height="675" alt="Networking Event" loading="lazy"/><div class="g-text">Networking Event</div></div>
     </div>
   </div>
 </section>
@@ -363,14 +446,12 @@ footer p{font-size:13px;color:var(--tl)}
       <div class="skill-item r"><h3>Content &amp; Crisis Comms</h3><p>Content creation, social media management, campaign management, and crisis communication.</p></div>
     </div>
     <h3 class="skills-sub">Tools I use</h3>
-    <div class="skills-list">
-      <div class="skill-item r"><h3>Community &amp; Growth</h3><p>Discord, Telegram, Zealy, Intract, Galxe, TaskON, CommonRoom, Modash</p></div>
-      <div class="skill-item r"><h3>Marketing &amp; Analytics</h3><p>HubSpot, Buffer, Sprout Social, Brandwatch, Mailchimp, Loomly, Google Analytics, Google Data Studio, Power BI, Grafana</p></div>
-      <div class="skill-item r"><h3>Events</h3><p>Luma, Eventbrite, Zoom Webinar, StreamYard, Hopin, Whova</p></div>
-      <div class="skill-item r"><h3>Project Management</h3><p>Notion, Jira, ClickUp, Trello, Monday, Connecteam, Zoho</p></div>
-      <div class="skill-item r"><h3>AI &amp; Automation</h3><p>Claude Code, ChatGPT, N8N, Typefully, custom Discord/Telegram bots</p></div>
-      <div class="skill-item r"><h3>Design &amp; Content</h3><p>Figma, Canva, Excel, Google Sheets, Loom</p></div>
-    </div>
+    <div class="tool-row r"><h4>Community &amp; Growth</h4><div class="exp-tags"><span class="exp-tag">Discord</span><span class="exp-tag">Telegram</span><span class="exp-tag">Zealy</span><span class="exp-tag">Intract</span><span class="exp-tag">Galxe</span><span class="exp-tag">TaskON</span><span class="exp-tag">CommonRoom</span><span class="exp-tag">Modash</span></div></div>
+    <div class="tool-row r"><h4>Marketing &amp; Analytics</h4><div class="exp-tags"><span class="exp-tag">HubSpot</span><span class="exp-tag">Buffer</span><span class="exp-tag">Sprout Social</span><span class="exp-tag">Brandwatch</span><span class="exp-tag">Mailchimp</span><span class="exp-tag">Loomly</span><span class="exp-tag">Google Analytics</span><span class="exp-tag">Google Data Studio</span><span class="exp-tag">Power BI</span><span class="exp-tag">Grafana</span></div></div>
+    <div class="tool-row r"><h4>Events</h4><div class="exp-tags"><span class="exp-tag">Luma</span><span class="exp-tag">Eventbrite</span><span class="exp-tag">Zoom Webinar</span><span class="exp-tag">StreamYard</span><span class="exp-tag">Hopin</span><span class="exp-tag">Whova</span></div></div>
+    <div class="tool-row r"><h4>Project Management</h4><div class="exp-tags"><span class="exp-tag">Notion</span><span class="exp-tag">Jira</span><span class="exp-tag">ClickUp</span><span class="exp-tag">Trello</span><span class="exp-tag">Monday</span><span class="exp-tag">Connecteam</span><span class="exp-tag">Zoho</span></div></div>
+    <div class="tool-row r"><h4>AI &amp; Automation</h4><div class="exp-tags"><span class="exp-tag">Claude Code</span><span class="exp-tag">ChatGPT</span><span class="exp-tag">N8N</span><span class="exp-tag">Typefully</span><span class="exp-tag">custom Discord/Telegram bots</span></div></div>
+    <div class="tool-row r"><h4>Design &amp; Content</h4><div class="exp-tags"><span class="exp-tag">Figma</span><span class="exp-tag">Canva</span><span class="exp-tag">Excel</span><span class="exp-tag">Google Sheets</span><span class="exp-tag">Loom</span></div></div>
   </div>
 </section>
 
@@ -405,19 +486,19 @@ footer p{font-size:13px;color:var(--tl)}
 <section id="contact">
   <div class="wrap">
     <div class="r">
-      <p class="s-label">Contact</p>
-      <h2 class="s-title" style="margin-bottom:20px">Let's connect</h2>
-      <div class="contact-left"><p>Looking to scale a Web3 ecosystem, launch a flagship event, or activate a global community? I help founders, foundations, and protocols turn audiences into engaged contributors. Let's talk.</p></div>
+      <div class="contact-left"><div class="s-label">Contact</div><h2 class="s-title">Let's connect</h2><p>Looking to scale a Web3 ecosystem, launch a flagship event, or activate a global community? I help founders, foundations, and protocols turn audiences into engaged contributors. Let's talk.</p></div>
       <ul class="contact-list">
         <li><a href="mailto:hire@jitendranaik.me"><span class="ci">&#9993;</span>hire@jitendranaik.me</a></li>
         <li><a href="tel:+917978960633"><span class="ci">&#9742;</span>+91 7978 960 633</a></li>
-        <li><a href="https://www.linkedin.com/in/jitendra-naik-8a2a89155/" target="_blank"><span class="ci">&#128279;</span>LinkedIn</a></li>
-        <li><a href="https://x.com/Jiten_2009" target="_blank"><span class="ci">&#120143;</span>@Jiten_2009</a></li>
-        <li><a href="https://t.me/jitenweb3" target="_blank"><span class="ci">&#9992;</span>Telegram: @jitenweb3</a></li>
+        <li><a href="https://www.linkedin.com/in/jitendra-naik-8a2a89155/" target="_blank" rel="noopener"><span class="ci">in</span>LinkedIn</a></li>
+        <li><a href="https://x.com/Jiten_2009" target="_blank" rel="noopener"><span class="ci">&#120143;</span>@Jiten_2009</a></li>
+        <li><a href="https://t.me/jitenweb3" target="_blank" rel="noopener"><span class="ci">&#9992;</span>Telegram: @jitenweb3</a></li>
       </ul>
     </div>
   </div>
 </section>
+
+<a class="float off" href="#contact">Contact</a>
 
 <footer><div class="wrap"><p>&copy; 2026 Jitendra Naik</p></div></footer>
 
@@ -428,18 +509,101 @@ footer p{font-size:13px;color:var(--tl)}
 </div>
 
 <script>
-const o=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('v')})},{threshold:.08});
-document.querySelectorAll('.r').forEach(el=>o.observe(el));
-document.querySelectorAll('.nav-links a').forEach(a=>{a.addEventListener('click',()=>document.getElementById('nb').classList.remove('open'))});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
-const lb=document.getElementById('lightbox');
-const lbImg=lb.querySelector('img');
-const lbCap=lb.querySelector('.lightbox-caption');
-const openLb=(src,alt,cap)=>{lbImg.src=src;lbImg.alt=alt||'';lbCap.textContent=cap||'';lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'};
-const closeLb=()=>{lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow=''};
-document.querySelectorAll('.g-item').forEach(item=>{item.addEventListener('click',()=>{const img=item.querySelector('img');const cap=item.querySelector('.g-text');if(img)openLb(img.src,img.alt,cap?cap.textContent:'')})});
+// Reveal on scroll
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');seen.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+$$('.r').forEach(el=>seen.observe(el));
+
+// Menu
+const nav=$('#nb'),burger=$('.hamburger');
+const menu=open=>{nav.classList.toggle('open',open);burger.setAttribute('aria-expanded',nav.classList.contains('open'))};
+burger.addEventListener('click',()=>menu());
+$$('.nav-links a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+
+// Floating contact button: hidden while the first screen or the contact section already offers one
+const near=new Set(),float=$('.float');
+const cover=new IntersectionObserver(es=>{es.forEach(e=>near[e.isIntersecting?'add':'delete'](e.target));float.classList.toggle('off',near.size>0)});
+cover.observe($('.btns'));cover.observe($('#contact'));
+
+// Count the numbers up; the final value is already in the HTML
+if(!still){
+  const count=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    count.unobserve(e.target);
+    const el=e.target,end=el.textContent,m=end.match(/^(\D*)([\d,]+)(.*)$/),n=+m[2].replace(/,/g,''),t0=performance.now();
+    const step=t=>{
+      const p=Math.min(1,Math.max(0,(t-t0)/1300));
+      el.textContent=p<1?m[1]+Math.round(n*(1-(1-p)**3)).toLocaleString('en-US')+m[3]:end;
+      if(p<1)requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }),{threshold:.6});
+  $$('.hero-stat span').forEach(el=>count.observe(el));
+}
+
+// Show all results
+$$('.more').forEach(b=>{
+  const list=b.previousElementSibling,label=b.textContent;
+  b.addEventListener('click',()=>{
+    const all=list.classList.toggle('all');
+    b.textContent=all?'Show fewer':label;
+    b.setAttribute('aria-expanded',all);
+    fill();
+  });
+});
+
+// Timeline fills as you scroll
+const line=$('.timeline'),bar=$('.t-fill'),jobs=$$('.exp-item');
+let queued=false;
+function fill(){
+  queued=false;
+  const r=line.getBoundingClientRect(),y=innerHeight*.6;
+  bar.style.transform=`scaleY(${Math.min(1,Math.max(0,(y-r.top)/r.height))})`;
+  jobs.forEach(j=>j.classList.toggle('on',j.getBoundingClientRect().top<y));
+}
+const queue=()=>{if(!queued){queued=true;requestAnimationFrame(fill)}};
+addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);fill();
+
+// Photo viewer
+const lb=$('#lightbox'),lbImg=lb.querySelector('img'),lbCap=$('.lightbox-caption'),lbX=$('.lightbox-close');
+let from=null;
+const openLb=item=>{const i=item.querySelector('img');from=item;lbImg.src=i.src;lbImg.alt=i.alt;lbCap.textContent=item.textContent.trim();lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbX.focus()};
+const closeLb=()=>{if(!from)return;lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.style.overflow='';from.focus({preventScroll:true});from=null};
+$$('.g-item').forEach(g=>{g.tabIndex=0;g.setAttribute('role','button');g.addEventListener('click',()=>openLb(g));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(g)}})});
 lb.addEventListener('click',e=>{if(e.target!==lbImg)closeLb()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();menu(false)}if(e.key==='Tab'&&from){e.preventDefault();lbX.focus()}});
+
+// Hero network: linked nodes with small transactions moving between them
+const cv=$('.hero canvas'),cx=cv.getContext('2d');
+let W=0,H=0,nodes=[],tx=[],raf=0,last=0;
+const D=150;
+function size(){
+  const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);
+  if(Math.abs(r.width-W)<1&&Math.abs(r.height-H)<1)return;
+  W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+  nodes=Array.from({length:Math.min(80,Math.round(W*H/13000))},()=>({x:Math.random()*W,y:Math.random()*H,a:(Math.random()-.5)*14,b:(Math.random()-.5)*14}));
+  tx=[];draw(0);
+}
+function draw(dt){
+  cx.clearRect(0,0,W,H);cx.lineWidth=1;
+  const links=[];
+  for(const n of nodes){n.x+=n.a*dt;n.y+=n.b*dt;if(n.x<0||n.x>W)n.a*=-1;if(n.y<0||n.y>H)n.b*=-1;n.x=Math.min(W,Math.max(0,n.x));n.y=Math.min(H,Math.max(0,n.y))}
+  for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+    const p=nodes[i],q=nodes[j],d=Math.hypot(p.x-q.x,p.y-q.y);
+    if(d<D){links.push([p,q]);cx.strokeStyle=`rgba(162,168,180,${.3*(1-d/D)})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
+  }
+  cx.fillStyle='rgba(162,168,180,.55)';
+  for(const n of nodes){cx.beginPath();cx.arc(n.x,n.y,1.8,0,7);cx.fill()}
+  if(links.length&&tx.length<7&&Math.random()<dt*3){const l=links[Math.floor(Math.random()*links.length)];tx.push({p:l[0],q:l[1],t:0})}
+  cx.fillStyle='#f0b90b';
+  tx=tx.filter(k=>(k.t+=dt*.8)<1);
+  for(const k of tx){cx.beginPath();cx.arc(k.p.x+(k.q.x-k.p.x)*k.t,k.p.y+(k.q.y-k.p.y)*k.t,2.6,0,7);cx.fill()}
+}
+const loop=t=>{draw(Math.min(.05,(t-last)/1000));last=t;raf=requestAnimationFrame(loop)};
+size();new ResizeObserver(size).observe(cv);
+if(!still)new IntersectionObserver(es=>{cancelAnimationFrame(raf);if(es[0].isIntersecting){last=performance.now();raf=requestAnimationFrame(loop)}}).observe(cv);
 </script>
 </body>
 </html>
